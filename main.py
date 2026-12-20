@@ -1,4 +1,4 @@
-"""Write the one-line entry to /output/entry.txt."""
+"""Write the one-line toddler-negotiation entry to /output/entry.txt."""
 import os
 
 LINE = "Broccoli is little trees and I'm not a giraffe, but I'll eat two if the story has the dinosaur page again."
